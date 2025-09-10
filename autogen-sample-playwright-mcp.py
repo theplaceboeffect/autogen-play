@@ -20,7 +20,7 @@ async def main() -> None:
             model_client=model_client,
             workbench=mcp, # For multiple MCP servers, put them in a list.
             model_client_stream=True,
-            max_tool_iterations=10
+            max_tool_iterations=10rc
         )
 
         the_task = """
