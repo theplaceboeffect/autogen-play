@@ -1,0 +1,4 @@
+.pythonenv/
+set-api-key.sh
+__pycache__
+node_modules
